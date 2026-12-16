@@ -3,7 +3,7 @@
 
 package:
   name: r-azurestor
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: 974f4ee9962ca994f0dd9284e0f2018cdfe789699f35d66f3a5b669de0cb18ea
 
 build:
-  number: 0
+  number: 1
   noarch: generic
   rpaths:
     - lib/R/lib/
